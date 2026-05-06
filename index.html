@@ -67,8 +67,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .headline{font-family:'Libre Baskerville',serif;font-style:italic;font-size:32px;line-height:1.2;font-weight:400;color:var(--black);margin-bottom:.6rem;}
 .subtext{font-size:14px;line-height:1.7;color:var(--grey-mid);font-weight:400;margin-bottom:2.5rem;}
 
-.rd-wrapper{background:var(--white);border:0.5px solid var(--border-mid);border-radius:12px;padding:2rem;margin-bottom:1rem;}
-.rd-wrapper-title{font-size:13px;font-weight:500;color:var(--black);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:0.5px solid var(--border);}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:15px 24px;background:var(--orange);color:#fff;font-family:'Work Sans',sans-serif;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:none;border-radius:8px;cursor:none;transition:opacity .15s,transform .1s;margin-top:.75rem;}
 .btn:not(:disabled):hover{opacity:.87;}
@@ -162,33 +160,19 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
       Quanto o Visual Law pode gerar para o seu jurídico em um ano?
     </div>
     <div class="step-nav">
-      <div class="sni active" id="si1"><div class="sni-num">1</div><span class="sni-label">Seus dados</span></div>
-      <div class="sni" id="si2"><div class="sni-num">2</div><span class="sni-label">Principal problema</span></div>
-      <div class="sni" id="si3"><div class="sni-num">3</div><span class="sni-label">Contexto do time</span></div>
-      <div class="sni" id="si4"><div class="sni-num">4</div><span class="sni-label">ROI estimado</span></div>
+      <div class="sni active" id="si1"><div class="sni-num">1</div><span class="sni-label">Principal problema</span></div>
+      <div class="sni" id="si2"><div class="sni-num">2</div><span class="sni-label">Contexto do time</span></div>
+      <div class="sni" id="si3"><div class="sni-num">3</div><span class="sni-label">ROI estimado</span></div>
     </div>
     <p class="sb-note">Estimativas com base em cases reais e estudos internacionais de Legal Design. Não é necessário ter dados exatos.</p>
   </aside>
 
   <main class="main">
 
-    <div id="s1" class="step active">
-      <div class="max-w">
-        <div class="prog-wrap"><span class="prog-label">Passo 1 de 4</span><div class="prog-track"><div class="prog-fill" style="width:25%"></div></div></div>
-        <h2 class="headline">Preencha para acessar a calculadora</h2>
-        <p class="subtext">Seu resultado chega no e-mail ao final. Leva menos de 3 minutos.</p>
-        <div class="rd-wrapper">
-          <p class="rd-wrapper-title">Seus dados de contato</p>
-          <div role="main" id="calculadora_roi_visual_law-679fc3aa14721c3389d5"></div>
-        </div>
-        <button class="btn" onclick="goStep2()">Continuar para a calculadora <span class="btn-arr">→</span></button>
-      </div>
-    </div>
-
-    <div id="s2" class="step">
+    <div id="s2" class="step active">
       <div class="max-w-lg">
-        <div class="prog-wrap"><span class="prog-label">Passo 2 de 4</span><div class="prog-track"><div class="prog-fill" style="width:50%"></div></div></div>
-        <button class="btn-back" onclick="goTo('s1',1)">← Voltar</button>
+        <div class="prog-wrap"><span class="prog-label">Passo 1 de 3</span><div class="prog-track"><div class="prog-fill" style="width:33%"></div></div></div>
+        <button class="btn-back" style="display:none" onclick="goTo('s2',1)">← Voltar</button>
         <h2 class="headline">Onde o jurídico perde mais tempo e dinheiro hoje?</h2>
         <p class="subtext">Escolha o cenário mais próximo da sua realidade.</p>
         <div class="sgrid">
@@ -222,8 +206,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 
     <div id="s3" class="step">
       <div class="max-w">
-        <div class="prog-wrap"><span class="prog-label">Passo 3 de 4</span><div class="prog-track"><div class="prog-fill" style="width:75%"></div></div></div>
-        <button class="btn-back" onclick="goTo('s2',2)">← Voltar</button>
+        <div class="prog-wrap"><span class="prog-label">Passo 2 de 3</span><div class="prog-track"><div class="prog-fill" style="width:66%"></div></div></div>
+        <button class="btn-back" onclick="goTo('s2',1)">← Voltar</button>
         <h2 class="headline" id="i-title" style="font-size:26px;"></h2>
         <p class="subtext" id="i-sub"></p>
         <div id="i-fields"></div>
@@ -234,7 +218,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
     <div id="s4" class="step">
       <div class="max-w" style="max-width:540px;">
         <div class="prog-wrap"><span class="prog-label">Resultado</span><div class="prog-track"><div class="prog-fill" style="width:100%"></div></div></div>
-        <button class="btn-back" onclick="goTo('s3',3)">← Refazer</button>
+        <button class="btn-back" onclick="goTo('s3',2)">← Refazer</button>
         <p class="result-intro">ROI anual estimado com Visual Law</p>
         <div class="range-row">
           <div class="rblock"><span class="rlabel">Conservador</span><span class="rval lo" id="r-lo"></span></div>
@@ -262,8 +246,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
   </main>
 </div>
 
-<script type="text/javascript" src="https://d335luupugsy2.cloudfront.net/js/rdstation-forms/stable/rdstation-forms.min.js"></script>
-<script type="text/javascript">new RDStationForms('calculadora_roi_visual_law-679fc3aa14721c3389d5','UA-215285394-1').createForm();</script>
 
 <script>
 const cur=document.getElementById('cur');
@@ -362,7 +344,7 @@ const DATA={
   }
 };
 
-function setSB(n){for(let i=1;i<=4;i++){const el=document.getElementById('si'+i);el.classList.remove('active','done');if(i<n)el.classList.add('done');else if(i===n)el.classList.add('active');}}
+function setSB(n){for(let i=1;i<=3;i++){const el=document.getElementById('si'+i);el.classList.remove('active','done');if(i<n)el.classList.add('done');else if(i===n)el.classList.add('active');}}
 
 function goTo(id,n){
   document.querySelectorAll('.step').forEach(s=>s.classList.remove('active'));
@@ -371,7 +353,6 @@ function goTo(id,n){
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
-function goStep2(){goTo('s2',2);}
 
 function selSym(key){
   sym=key;sels={};
@@ -393,7 +374,7 @@ function selSym(key){
     blk.appendChild(row);c.appendChild(blk);
   });
   document.getElementById('btn-calc').disabled=true;
-  goTo('s3',3);
+  goTo('s3',2);
 }
 
 function checkReady(){document.getElementById('btn-calc').disabled=!DATA[sym].qs.every(q=>sels[q.id]!==undefined);}
@@ -413,7 +394,7 @@ function calcROI(){
     bkd.appendChild(div);
   });
   document.getElementById('r-disc').textContent=r.disc;
-  goTo('s4',4);
+  goTo('s4',3);
 }
 </script>
 </body>
